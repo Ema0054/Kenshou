@@ -7,7 +7,7 @@
 <title>sample201</title>
 </head>
 <body>
-<h1>Hello JSP!！！！</h1>
+<h1>Hello JSP!！！！！！</h1>
 <%
 out.println("こんにちはJSP");
 %>
