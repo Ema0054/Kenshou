@@ -27,7 +27,6 @@ public class Sample101 extends HttpServlet {
 		out.println("<h1>Hello Servlet!</h1>");
 		out.println("</body>");
 		out.println("</html>");
-		out.println("");
 	}
 
 }
